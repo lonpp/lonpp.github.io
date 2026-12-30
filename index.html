@@ -313,6 +313,7 @@
         .video-box .play img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; }
         #stageContent { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
         #stageContent .video-box { width: min(100%, 1100px); }
+        .video-box.r169 { aspect-ratio: 16 / 9; }  /* 16:9 的片（VIDEOS 裡 r169: true） */
         #stageContent img.lowres { width: auto; height: auto; max-width: min(100%, 1000px); max-height: 100%; image-rendering: auto; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18); }
         .vsw { display: inline-flex; flex-wrap: wrap; gap: 0.4rem; }
         .vsw button { border: 1px solid var(--line, currentColor); padding: 0.25rem 0.7rem; min-height: 32px; font: inherit; font-size: 0.85rem; color: var(--muted); background: transparent; cursor: pointer; }
@@ -598,7 +599,7 @@
                                 <span class="badge"><span class="tri"></span>Video · 20 min</span>
                             </div>
                             <div class="work-info">
-                                <span class="t"><span class="work-title-en">THE NEWBORN SERIES</span></span>
+                                <span class="t"><span class="work-title-en">THE NEWBORN SERIES</span><span class="work-title-zh">新生系列</span></span>
                                 <span class="y">2026</span>
                                 <span class="m"><span lang="en">Video</span><span lang="zh-Hant">錄像</span></span>
                             </div>
@@ -608,6 +609,60 @@
                                 <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
                                 <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
                                 <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>20 min</dd>
+                                <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
+                                    <span class="vsw" role="group" aria-label="Language version">
+                                        <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
+                                        <button type="button" data-vsw="deen" aria-pressed="false">Deutsch · English</button>
+                                    </span>
+                                </dd>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="work reveal" data-id="reference-range" data-cat="video" data-video="referencerange">
+                        <button type="button" class="work-btn">
+                            <div class="work-media video">
+                                <img src="images/works/reference-range.jpg" alt="REFERENCE RANGE, video still" loading="lazy" width="1280" height="720">
+                                <span class="badge"><span class="tri"></span>Video · 25 min</span>
+                            </div>
+                            <div class="work-info">
+                                <span class="t"><span class="work-title-en">REFERENCE RANGE</span><span class="work-title-zh">參考範圍</span></span>
+                                <span class="y">2026</span>
+                                <span class="m"><span lang="en">Video</span><span lang="zh-Hant">錄像</span></span>
+                            </div>
+                        </button>
+                        <div class="work-detail">
+                            <dl class="spec">
+                                <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
+                                <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
+                                <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>25 min</dd>
+                                <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
+                                    <span class="vsw" role="group" aria-label="Language version">
+                                        <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
+                                        <button type="button" data-vsw="deen" aria-pressed="false">Deutsch · English</button>
+                                    </span>
+                                </dd>
+                            </dl>
+                        </div>
+                    </article>
+
+                    <article class="work reveal" data-id="the-dark-ages" data-cat="video" data-video="darkages">
+                        <button type="button" class="work-btn">
+                            <div class="work-media video">
+                                <img src="images/works/the-dark-ages.jpg" alt="THE DARK AGES, video still" loading="lazy" width="1280" height="720">
+                                <span class="badge"><span class="tri"></span>Video · 12 min</span>
+                            </div>
+                            <div class="work-info">
+                                <span class="t"><span class="work-title-en">THE DARK AGES</span><span class="work-title-zh">黑暗時代</span></span>
+                                <span class="y">2026</span>
+                                <span class="m"><span lang="en">Video</span><span lang="zh-Hant">錄像</span></span>
+                            </div>
+                        </button>
+                        <div class="work-detail">
+                            <dl class="spec">
+                                <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
+                                <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
+                                <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>12 min</dd>
                                 <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
                                     <span class="vsw" role="group" aria-label="Language version">
                                         <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
@@ -949,9 +1004,16 @@
         const VIDEOS = {
             // 作品預覽片段合併：風行不止、愛麗絲的新生、滲人（5 分鐘）
             reel: { url: 'https://youtu.be/NE2zB_j3s1E', embed: true, poster: 'images/works/wind-continues-in-motion.jpg' },
-            // THE NEWBORN SERIES（20 分鐘）：zh = 中文版（預設）、deen = 德文／英文版；可在作品視窗切換
-            newborn: { url: 'https://youtu.be/mb5S88szJZM', embed: true, poster: 'images/works/newborn-series.jpg',
-                alt: { zh: 'https://youtu.be/mb5S88szJZM', deen: 'https://youtu.be/thrXpBKozIY' } }
+            // 三部錄像：zh = 中文版（預設）、deen = 德文／英文版；可在作品視窗切換
+            // THE NEWBORN SERIES V4（20 分鐘；deen 是德文配音版 DEDE，德上英下字幕）
+            newborn: { url: 'https://youtu.be/-c-h79dTYjk', embed: true, r169: true, poster: 'images/works/newborn-series.jpg',
+                alt: { zh: 'https://youtu.be/-c-h79dTYjk', deen: 'https://youtu.be/HEJ4OXna6_Q' } },
+            // REFERENCE RANGE（25 分鐘）：中文 v3、德文字幕 v3.1
+            referencerange: { url: 'https://youtu.be/SI1QRcVX8Z4', embed: true, r169: true, poster: 'images/works/reference-range.jpg',
+                alt: { zh: 'https://youtu.be/SI1QRcVX8Z4', deen: 'https://youtu.be/DFftTMVHaX4' } },
+            // THE DARK AGES v4（12 分鐘）
+            darkages: { url: 'https://youtu.be/fZh_4BYxKTQ', embed: true, r169: true, poster: 'images/works/the-dark-ages.jpg',
+                alt: { zh: 'https://youtu.be/fZh_4BYxKTQ', deen: 'https://youtu.be/r9gRLgZGTtk' } }
         };
         const vSel = {};  // 使用者選的語言版本
         function videoUrl(key) {
@@ -1007,7 +1069,7 @@
             const v = VIDEOS[key];
             const poster = '<img src="' + v.poster + '" alt="">';
             if (!v.embed) return '<div class="video-box"><a class="play" href="' + videoUrl(key) + '" target="_blank" rel="noopener" aria-label="Watch on YouTube">' + poster + '</a></div>';
-            return '<div class="video-box" data-player="' + key + '"><button type="button" class="play" aria-label="Play video">' + poster + '</button></div>';
+            return '<div class="video-box' + (v.r169 ? ' r169' : '') + '" data-player="' + key + '"><button type="button" class="play" aria-label="Play video">' + poster + '</button></div>';
         }
         function playIn(box) {
             const v = VIDEOS[box.dataset.player]; if (!v) return;
@@ -1025,7 +1087,7 @@
             const box = document.querySelector('#reel .video-box');
             if (box && !VIDEOS.reel.embed) box.outerHTML = videoBox('reel');
         })();
-        // 語言版本切換（THE NEWBORN SERIES）：按下後直接換片播放
+        // 語言版本切換（有 alt 的影片）：按下後直接換片播放
         function syncVsw(root) {
             const key = current && current.dataset.video;
             if (!key || !VIDEOS[key] || !VIDEOS[key].alt) return;
