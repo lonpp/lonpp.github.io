@@ -609,12 +609,7 @@
                                 <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
                                 <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
                                 <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>20 min</dd>
-                                <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
-                                    <span class="vsw" role="group" aria-label="Language version">
-                                        <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
-                                        <button type="button" data-vsw="deen" aria-pressed="false">Deutsch · English</button>
-                                    </span>
-                                </dd>
+                                <dt><span lang="en" data-de="Ausschnitt">Excerpt</span><span lang="zh-Hant">片段</span></dt><dd><span lang="en" data-de="Vorschau, 3 Min.">Preview, 3 min</span><span lang="zh-Hant">預覽，3 分鐘</span></dd>
                             </dl>
                         </div>
                     </article>
@@ -636,12 +631,7 @@
                                 <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
                                 <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
                                 <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>25 min</dd>
-                                <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
-                                    <span class="vsw" role="group" aria-label="Language version">
-                                        <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
-                                        <button type="button" data-vsw="deen" aria-pressed="false">Deutsch · English</button>
-                                    </span>
-                                </dd>
+                                <dt><span lang="en" data-de="Ausschnitt">Excerpt</span><span lang="zh-Hant">片段</span></dt><dd><span lang="en" data-de="Arbeitsfassung, 3 Min.">Work in progress, 3 min</span><span lang="zh-Hant">工作版，3 分鐘</span></dd>
                             </dl>
                         </div>
                     </article>
@@ -663,12 +653,7 @@
                                 <dt><span lang="en" data-de="Jahr">Year</span><span lang="zh-Hant">年份</span></dt><dd>2026</dd>
                                 <dt><span lang="en">Medium</span><span lang="zh-Hant">媒材</span></dt><dd><span lang="en">Video</span><span lang="zh-Hant">錄像</span></dd>
                                 <dt><span lang="en" data-de="Dauer">Duration</span><span lang="zh-Hant">片長</span></dt><dd>12 min</dd>
-                                <dt><span lang="en" data-de="Sprache">Language</span><span lang="zh-Hant">語言版本</span></dt><dd>
-                                    <span class="vsw" role="group" aria-label="Language version">
-                                        <button type="button" data-vsw="zh" aria-pressed="false">中文</button>
-                                        <button type="button" data-vsw="deen" aria-pressed="false">Deutsch · English</button>
-                                    </span>
-                                </dd>
+                                <dt><span lang="en" data-de="Ausschnitt">Excerpt</span><span lang="zh-Hant">片段</span></dt><dd><span lang="en" data-de="Arbeitsfassung, 3 Min.">Work in progress, 3 min</span><span lang="zh-Hant">工作版，3 分鐘</span></dd>
                             </dl>
                         </div>
                     </article>
@@ -1004,16 +989,10 @@
         const VIDEOS = {
             // 作品預覽片段合併：風行不止、愛麗絲的新生、滲人（5 分鐘）
             reel: { url: 'https://youtu.be/NE2zB_j3s1E', embed: true, poster: 'images/works/wind-continues-in-motion.jpg' },
-            // 三部錄像：zh = 中文版（預設）、deen = 德文／英文版；可在作品視窗切換
-            // THE NEWBORN SERIES V4（20 分鐘；deen 是德文配音版 DEDE，德上英下字幕）
-            newborn: { url: 'https://youtu.be/-c-h79dTYjk', embed: true, r169: true, poster: 'images/works/newborn-series.jpg',
-                alt: { zh: 'https://youtu.be/-c-h79dTYjk', deen: 'https://youtu.be/HEJ4OXna6_Q' } },
-            // REFERENCE RANGE（25 分鐘）：中文 v3、德文字幕 v3.1
-            referencerange: { url: 'https://youtu.be/SI1QRcVX8Z4', embed: true, r169: true, poster: 'images/works/reference-range.jpg',
-                alt: { zh: 'https://youtu.be/SI1QRcVX8Z4', deen: 'https://youtu.be/DFftTMVHaX4' } },
-            // THE DARK AGES v4（12 分鐘）
-            darkages: { url: 'https://youtu.be/fZh_4BYxKTQ', embed: true, r169: true, poster: 'images/works/the-dark-ages.jpg',
-                alt: { zh: 'https://youtu.be/fZh_4BYxKTQ', deen: 'https://youtu.be/r9gRLgZGTtk' } }
+            // 三部錄像都只放預覽片段，不放全片（有影展不收已在網路公開的片；2026-12-30 作者定）
+            newborn: { url: 'https://youtu.be/TTqojwuk2lg', embed: true, r169: true, poster: 'images/works/newborn-series.jpg' },
+            referencerange: { url: 'https://youtu.be/ceSZhKf4sPw', embed: true, r169: true, poster: 'images/works/reference-range.jpg' },
+            darkages: { url: 'https://youtu.be/d-iPwYi0xgg', embed: true, r169: true, poster: 'images/works/the-dark-ages.jpg' }
         };
         const vSel = {};  // 使用者選的語言版本
         function videoUrl(key) {
